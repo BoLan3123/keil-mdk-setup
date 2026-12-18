@@ -1,0 +1,37 @@
+# ---------- 构建产物 / 预编译可执行文件 ----------
+build/
+dist/
+release/
+*.exe
+*.zip
+*.spec
+
+# ---------- 第三方资产（受各自许可约束，不随源码分发） ----------
+*.pack
+*.iso
+*.vmdk
+*.vmx
+*.nvram
+*.flp
+*.part
+*.part.json
+*.7z
+
+# ---------- 本机验证工具链与取证 ----------
+# 含本机绝对路径、测试虚拟机凭据、原始报告；关键结论已写入 docs/PRODUCT_SUMMARY.md
+vmtest/
+*.png
+
+# ---------- Python / 编辑器 / 工作区 ----------
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.mypy_cache/
+.pytest_cache/
+.workbuddy/
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
