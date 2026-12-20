@@ -171,6 +171,11 @@ tests/              77 个单元测试（纯函数 + 伪造服务器 + mock）
 | v1.1 | 修复空白机 `.Local` / AC6 / UV4 退出码判断；新增 ST-Link 驱动自动安装尝试与烧录说明 |
 | v1.2 | 新增 µVision 管理员运行设置、客户信息中性默认值、GBK 控制台编码兜底；说明书新增 ST-Link 与 License Management 两章 |
 
+## 联系方式
+
+- QQ：3123484280
+- Bilibili：[个人空间](https://space.bilibili.com/28278040)
+
 ## License
 
 [MIT](LICENSE) — 仅覆盖本项目源码，不覆盖任何第三方软件、器件包或安装包。
